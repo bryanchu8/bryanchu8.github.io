@@ -119,7 +119,7 @@ h1 {
 }
 
 .about-section {
-    padding-top: 25px;
+    padding-top: 0px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
@@ -147,7 +147,7 @@ u1 {
 li {
     list-style: none;
     font-family: 'Quicksand', sans-serif;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 500;
 }
 
@@ -156,7 +156,7 @@ li b {
 }
 
 #hobbies {
-    margin-top: 50px;
+    margin-top: 0px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -197,7 +197,7 @@ li b {
 }
 
 .experience-main {
-    margin-top: 48px;
+    margin-top: 0px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
